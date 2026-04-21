@@ -69,12 +69,6 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/testimonials" className="text-white/80 hover:text-primary-400 transition-colors flex items-center group text-sm">
-                  <FiArrowRight size={14} className="mr-2 opacity-0 group-hover:opacity-100 group-hover:translate-x-1 transition-all" />
-                  <span>Testimonials</span>
-                </Link>
-              </li>
-              <li>
                 <Link href="/blog" className="text-white/80 hover:text-primary-400 transition-colors flex items-center group text-sm">
                   <FiArrowRight size={14} className="mr-2 opacity-0 group-hover:opacity-100 group-hover:translate-x-1 transition-all" />
                   <span>Blog</span>

@@ -52,9 +52,6 @@ const portfolioItems = [
         <li>Integration with other marketing channels</li>
       </ul>
       
-      <h2>Client Testimonial</h2>
-      <p>"The bus advertising campaign exceeded our expectations. The visibility and reach were outstanding, and we saw a significant increase in customer inquiries and store visits. Katyani Media's professional approach and attention to detail made this campaign a huge success." - Marketing Director, Client Company</p>
-      
       <h2>Conclusion</h2>
       <p>This bus advertising campaign demonstrates the power of strategic outdoor advertising in reaching large urban audiences. By combining creative design, strategic placement, and professional execution, we delivered measurable results that significantly impacted our client's business growth.</p>
     `,
@@ -115,9 +112,6 @@ const portfolioItems = [
         <li>Effective lead capture and follow-up systems</li>
       </ul>
       
-      <h2>Client Testimonial</h2>
-      <p>"Katyani Media transformed our annual conference into a powerful brand-building and lead generation event. Their attention to detail, professional execution, and strategic approach exceeded all our expectations. The results speak for themselves." - CEO, Client Company</p>
-      
       <h2>Conclusion</h2>
       <p>This corporate event marketing campaign demonstrates how well-executed events can serve as powerful tools for brand building, lead generation, and business growth. Through strategic planning and professional execution, we created an event that delivered measurable results and lasting impact.</p>
     `,
@@ -176,9 +170,6 @@ const portfolioItems = [
         <li>Integration with other marketing efforts</li>
       </ul>
       
-      <h2>Client Testimonial</h2>
-      <p>"The radio advertising campaign significantly boosted our brand awareness and customer traffic. Katyani Media's strategic approach and creative execution helped us reach our target audience effectively and drive real business results." - Marketing Manager, Client Company</p>
-      
       <h2>Conclusion</h2>
       <p>This radio advertising campaign demonstrates the continued power of audio advertising in reaching and engaging target audiences. Through strategic planning, creative execution, and optimal media placement, we delivered measurable results that drove business growth for our client.</p>
     `,
@@ -236,9 +227,6 @@ const portfolioItems = [
         <li>Optimal timing aligned with buying season</li>
         <li>Professional installation and maintenance</li>
       </ul>
-      
-      <h2>Client Testimonial</h2>
-      <p>"The metro station campaign effectively reached our target audience of urban professionals and families. The increase in inquiries and property visits exceeded our expectations. Katyani Media's strategic approach and professional execution made this campaign a success." - Sales Director, Client Company</p>
       
       <h2>Conclusion</h2>
       <p>This metro station advertising campaign demonstrates the effectiveness of strategic transit advertising in reaching engaged urban audiences. Through careful placement selection, compelling design, and professional execution, we delivered measurable results that drove business growth for our client.</p>
@@ -299,9 +287,6 @@ const portfolioItems = [
         <li>Comprehensive tracking and measurement</li>
       </ul>
       
-      <h2>Client Testimonial</h2>
-      <p>"The pamphlet distribution campaign delivered exceptional results. The response rate and appointment bookings exceeded our expectations. Katyani Media's professional approach and attention to detail made this campaign highly successful." - Operations Manager, Client Company</p>
-      
       <h2>Conclusion</h2>
       <p>This pamphlet distribution campaign demonstrates the continued effectiveness of direct marketing in reaching local audiences. Through strategic targeting, professional execution, and comprehensive tracking, we delivered measurable results that drove business growth for our client.</p>
     `,
@@ -360,9 +345,6 @@ const portfolioItems = [
         <li>Strategic event selection and positioning</li>
         <li>Social media integration and engagement</li>
       </ul>
-      
-      <h2>Client Testimonial</h2>
-      <p>"The cycle advertising campaign perfectly aligned with our brand's sustainability values while effectively reaching our target audience. The innovative approach and professional execution made this campaign a standout success." - Brand Manager, Client Company</p>
       
       <h2>Conclusion</h2>
       <p>This cycle advertising campaign demonstrates how innovative, eco-friendly marketing approaches can effectively reach audiences while reinforcing brand values. Through creative execution and strategic event participation, we delivered measurable results that enhanced brand awareness and engagement.</p>

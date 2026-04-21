@@ -323,7 +323,7 @@ const blogPosts = [
         <li>Social media mentions and engagement</li>
         <li>Foot traffic and store visits</li>
         <li>Lead generation and inquiries</li>
-        <li>Customer feedback and testimonials</li>
+        <li>Customer feedback and survey responses</li>
       </ul>
       
       <h2>Real-World Impact</h2>

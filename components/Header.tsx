@@ -87,11 +87,6 @@ export default function Header() {
       hasDropdown: false,
     },
     {
-      label: 'Testimonials',
-      href: '/testimonials',
-      hasDropdown: false,
-    },
-    {
       label: 'Blog',
       href: '/blog',
       hasDropdown: false,
