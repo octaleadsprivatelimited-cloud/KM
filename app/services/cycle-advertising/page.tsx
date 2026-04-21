@@ -24,7 +24,7 @@ export default function CycleAdvertisingPage() {
     <div className="w-full pb-16 bg-black">
       <section className="relative h-[500px] mb-12 overflow-hidden -mt-16">
         <Image
-          src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1920&q=80"
+          src="/services/cycle-1.png"
           alt="Cycle Advertising - Eco-Friendly Mobile Advertising"
           fill
           className="object-cover"
@@ -49,7 +49,7 @@ export default function CycleAdvertisingPage() {
               <div className="mb-8">
                 <div className="relative w-full h-80 rounded-lg overflow-hidden border border-primary-800">
                   <Image
-                    src="https://images.unsplash.com/photo-1502744688674-c619d1586c4a?w=1200&q=80"
+                    src="/services/cycle-2.png"
                     alt="Cycle Advertising Solutions"
                     fill
                     className="object-cover"
@@ -137,4 +137,5 @@ export default function CycleAdvertisingPage() {
     </div>
   )
 }
+
 

@@ -24,7 +24,7 @@ export default function MetroAdvertisingPage() {
     <div className="w-full pb-16 bg-black">
       <section className="relative h-[500px] mb-12 overflow-hidden -mt-16">
         <Image
-          src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=1920&q=80"
+          src="/services/metro-1.png"
           alt="Metro Advertising - Reach Urban Commuters Daily"
           fill
           className="object-cover"
@@ -49,7 +49,7 @@ export default function MetroAdvertisingPage() {
               <div className="mb-8">
                 <div className="relative w-full h-80 rounded-lg overflow-hidden border border-primary-800">
                   <Image
-                    src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=1200&q=80"
+                    src="/services/metro-1.png"
                     alt="Metro Advertising Solutions"
                     fill
                     className="object-cover"
@@ -137,4 +137,5 @@ export default function MetroAdvertisingPage() {
     </div>
   )
 }
+
 

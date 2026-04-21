@@ -24,7 +24,7 @@ export default function GateBoardPage() {
     <div className="w-full pb-16 bg-black">
       <section className="relative h-[500px] mb-12 overflow-hidden -mt-16">
         <Image
-          src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=1920&q=80"
+          src="/services/bill-board-1.png"
           alt="Gate Board - High-Visibility Entry Point Advertising"
           fill
           className="object-cover"
@@ -49,7 +49,7 @@ export default function GateBoardPage() {
               <div className="mb-8">
                 <div className="relative w-full h-80 rounded-lg overflow-hidden border border-primary-800">
                   <Image
-                    src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1200&q=80"
+                    src="/services/bill-board-1.png"
                     alt="Gate Board Advertising Solutions"
                     fill
                     className="object-cover"
@@ -137,4 +137,5 @@ export default function GateBoardPage() {
     </div>
   )
 }
+
 

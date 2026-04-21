@@ -18,14 +18,14 @@ const services: Service[] = [
     title: 'Bus Advertising',
     description: 'Effective bus advertising solutions to reach a wide audience and maximize brand visibility across urban routes.',
     href: '/services/bus-advertising',
-    image: 'https://images.unsplash.com/photo-1557223562-6c77ef16210f?w=800&q=80',
+    image: '/services/bus-1.png',
   },
   {
     icon: <FiActivity size={32} />,
     title: 'Cycle Advertising',
     description: 'Eco-friendly cycle advertising solutions for targeted local marketing campaigns and mobile brand promotion.',
     href: '/services/cycle-advertising',
-    image: 'https://images.unsplash.com/photo-1502744688674-c619d1586c4a?w=800&q=80',
+    image: '/services/cycle-1.png',
   },
   {
     icon: <FiRadio size={32} />,
@@ -39,7 +39,7 @@ const services: Service[] = [
     title: 'Pamphlet Distribution',
     description: 'Professional pamphlet distribution services for targeted local marketing campaigns and direct customer engagement.',
     href: '/services/pamphlet-distribution',
-    image: 'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=800&q=80',
+    image: '/services/phamplets.png',
   },
   {
     icon: <FiCalendar size={32} />,
@@ -53,7 +53,7 @@ const services: Service[] = [
     title: 'Gate Board',
     description: 'Professional gate board advertising solutions for high-visibility brand promotion at strategic entry and exit points.',
     href: '/services/gate-board',
-    image: 'https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80',
+    image: '/services/bill-board-1.png',
   },
   {
     icon: <FiTv size={32} />,
@@ -67,28 +67,28 @@ const services: Service[] = [
     title: 'Metro Advertising',
     description: 'Strategic metro advertising solutions to reach commuters and urban audiences during their daily transit.',
     href: '/services/metro-advertising',
-    image: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=800&q=80',
+    image: '/services/metro-1.png',
   },
   {
     icon: <FiUser size={32} />,
     title: 'Look Walker',
     description: 'Human billboard and look walker advertising services for maximum brand visibility and memorable brand interactions.',
     href: '/services/look-walker',
-    image: 'https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=800&q=80',
+    image: '/services/walking.png',
   },
   {
     icon: <FiUsers size={32} />,
     title: 'RWA Activities',
     description: 'Resident Welfare Association (RWA) marketing and engagement activities for local brand promotion and community connection.',
     href: '/services/rwa-activities',
-    image: 'https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=800&q=80',
+    image: '/services/apartment.png',
   },
   {
     icon: <FiUsers size={32} />,
     title: 'Political Campaign',
     description: 'Comprehensive political campaign management and marketing services for effective voter outreach and electoral success.',
     href: '/services/political-campaign',
-    image: 'https://images.unsplash.com/photo-1529107386315-e1a2ed48a78e?w=800&q=80',
+    image: '/services/politics.png',
   },
 ]
 

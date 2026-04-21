@@ -24,7 +24,7 @@ export default function LookWalkerPage() {
     <div className="w-full pb-16 bg-black">
       <section className="relative h-[500px] mb-12 overflow-hidden -mt-16">
         <Image
-          src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=1920&q=80"
+          src="/services/walking.png"
           alt="Look Walker - Human Billboard Advertising"
           fill
           className="object-cover"
@@ -49,7 +49,7 @@ export default function LookWalkerPage() {
               <div className="mb-8">
                 <div className="relative w-full h-80 rounded-lg overflow-hidden border border-primary-800">
                   <Image
-                    src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&q=80"
+                    src="/services/walking.png"
                     alt="Look Walker Advertising Solutions"
                     fill
                     className="object-cover"
@@ -137,4 +137,5 @@ export default function LookWalkerPage() {
     </div>
   )
 }
+
 

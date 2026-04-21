@@ -24,7 +24,7 @@ export default function PamphletDistributionPage() {
     <div className="w-full pb-16 bg-black">
       <section className="relative h-[500px] mb-12 overflow-hidden -mt-16">
         <Image
-          src="https://images.unsplash.com/photo-1586953208448-b95a79798f07?w=1920&q=80"
+          src="/services/phamplets.png"
           alt="Pamphlet Distribution - Targeted Local Marketing Campaigns"
           fill
           className="object-cover"
@@ -49,7 +49,7 @@ export default function PamphletDistributionPage() {
               <div className="mb-8">
                 <div className="relative w-full h-80 rounded-lg overflow-hidden border border-primary-800">
                   <Image
-                    src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=1200&q=80"
+                    src="/services/phamplet.jpg"
                     alt="Pamphlet Distribution Services"
                     fill
                     className="object-cover"
@@ -137,4 +137,5 @@ export default function PamphletDistributionPage() {
     </div>
   )
 }
+
 

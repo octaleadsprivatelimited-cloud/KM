@@ -24,7 +24,7 @@ export default function BusAdvertisingPage() {
     <div className="w-full pb-16 bg-black">
       <section className="relative h-[500px] mb-12 overflow-hidden -mt-16">
         <Image
-          src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=1920&q=80"
+          src="/services/bus-1.png"
           alt="Bus Advertising - Maximum Visibility on the Move"
           fill
           className="object-cover"
@@ -49,7 +49,7 @@ export default function BusAdvertisingPage() {
               <div className="mb-8">
                 <div className="relative w-full h-80 rounded-lg overflow-hidden border border-primary-800">
                   <Image
-                    src="https://images.unsplash.com/photo-1557223562-6c77ef16210f?w=1200&q=80"
+                    src="/services/bus-2.png"
                     alt="Bus Advertising Solutions"
                     fill
                     className="object-cover"
@@ -137,4 +137,5 @@ export default function BusAdvertisingPage() {
     </div>
   )
 }
+
 

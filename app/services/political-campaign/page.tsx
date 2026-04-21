@@ -24,7 +24,7 @@ export default function PoliticalCampaignPage() {
     <div className="w-full pb-16 bg-black">
       <section className="relative h-[500px] mb-12 overflow-hidden -mt-16">
         <Image
-          src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=1920&q=80"
+          src="/services/politics.png"
           alt="Political Campaign - Effective Voter Outreach & Engagement"
           fill
           className="object-cover"
@@ -49,7 +49,7 @@ export default function PoliticalCampaignPage() {
               <div className="mb-8">
                 <div className="relative w-full h-80 rounded-lg overflow-hidden border border-primary-800">
                   <Image
-                    src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&q=80"
+                    src="/services/politics.png"
                     alt="Political Campaign Solutions"
                     fill
                     className="object-cover"
@@ -168,3 +168,4 @@ export default function PoliticalCampaignPage() {
     </div>
   )
 }
+

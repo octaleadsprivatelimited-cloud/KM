@@ -24,7 +24,7 @@ export default function RWAActivitiesPage() {
     <div className="w-full pb-16 bg-black">
       <section className="relative h-[500px] mb-12 overflow-hidden -mt-16">
         <Image
-          src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=1920&q=80"
+          src="/services/apartment.png"
           alt="RWA Activities - Community Engagement & Local Marketing"
           fill
           className="object-cover"
@@ -49,7 +49,7 @@ export default function RWAActivitiesPage() {
               <div className="mb-8">
                 <div className="relative w-full h-80 rounded-lg overflow-hidden border border-primary-800">
                   <Image
-                    src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1200&q=80"
+                    src="/services/apartment.png"
                     alt="RWA Activities & Marketing Solutions"
                     fill
                     className="object-cover"
@@ -167,4 +167,5 @@ export default function RWAActivitiesPage() {
     </div>
   )
 }
+
 
